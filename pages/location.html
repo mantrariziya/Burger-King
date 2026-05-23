@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Burger King — Our Location</title>
+    <style>
+        :root {
+            --primary: #e8a020;
+            --dark: #1a1a1a;
+            --white: #ffffff;
+            --text-muted: rgba(255, 255, 255, 0.7);
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Poppins', sans-serif;
+            --transition: 0.3s ease;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--dark);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 60px;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-logo img {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
+        }
+
+        .nav-logo span {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            color: var(--primary);
+        }
+
+        .back-btn {
+            text-decoration: none;
+            color: var(--white);
+            font-size: 14px;
+            font-weight: 600;
+            padding: 10px 24px;
+            border: 1.5px solid var(--primary);
+            border-radius: 50px;
+            transition: all var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .back-btn:hover {
+            background: var(--primary);
+            color: var(--dark);
+        }
+
+        /* ===== HERO BANNER ===== */
+        .location-hero {
+            margin-top: 76px;
+            position: relative;
+            height: 280px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .location-hero::before {
+            content: '';
+            position: absolute;
+            inset: -20px;
+            background: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80') center/cover no-repeat;
+            filter: blur(5px) brightness(0.35);
+            z-index: 0;
+        }
+
+        .location-hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .location-hero-content span {
+            display: inline-block;
+            background: rgba(232, 160, 32, 0.12);
+            border: 1px solid rgba(232, 160, 32, 0.4);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 5px 14px;
+            border-radius: 50px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .location-hero-content h1 {
+            font-family: var(--font-heading);
+            font-size: 52px;
+            color: var(--white);
+            text-shadow: 2px 4px 16px rgba(0,0,0,0.8);
+        }
+
+        /* ===== INFO CARDS ===== */
+        .info-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 50px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 30px 24px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            transition: all var(--transition);
+        }
+
+        .info-card:hover {
+            border-color: var(--primary);
+            background: rgba(232, 160, 32, 0.06);
+            transform: translateY(-4px);
+        }
+
+        .info-icon {
+            font-size: 32px;
+            flex-shrink: 0;
+        }
+
+        .info-card h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        /* ===== MAP SECTION ===== */
+        .map-section {
+            padding: 0 60px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .map-section h2 {
+            font-family: var(--font-heading);
+            font-size: 32px;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .map-wrapper {
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+            display: block;
+        }
+
+        /* ===== FOOTER STRIP ===== */
+        .footer-strip {
+            text-align: center;
+            padding: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            color: rgba(255, 255, 255, 0.35);
+            font-size: 13px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .navbar { padding: 14px 20px; }
+            .location-hero-content h1 { font-size: 32px; }
+            .info-section {
+                grid-template-columns: 1fr;
+                padding: 30px 20px;
+            }
+            .map-section { padding: 0 20px 40px; }
+            iframe { height: 350px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="../index.html" class="nav-logo">
+            <img src="../assets/images/logo.png" alt="Burger King Logo">
+            <span>Burger King</span>
+        </a>
+        <a href="../index.html" class="back-btn">&#8592; Back to Home</a>
+    </header>
+
+    <!-- HERO BANNER -->
+    <div class="location-hero">
+        <div class="location-hero-content">
+            <span>📍 Find Us</span>
+            <h1>Our Location</h1>
+        </div>
+    </div>
+
+    <!-- INFO CARDS -->
+    <div class="info-section">
+        <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+                <h3>Address</h3>
+                <p>Burger King, Surat,<br>Gujarat — 395001, India</p>
+            </div>
+        </div>
+        <div class="info-card">
+            <div class="info-icon">🕐</div>
+            <div>
+                <h3>Opening Hours</h3>
+                <p>Mon – Fri: 10am – 11pm<br>Sat – Sun: 9am – 12am</p>
+            </div>
+        </div>
+        <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div>
+                <h3>Contact</h3>
+                <p>+91 88662 85001<br>info@burgerking.in</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="map-section">
+        <h2>📌 Find Us On Map</h2>
+        <div class="map-wrapper">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29755.93273610009!2d72.82943156773057!3d21.212346338634653!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04f2f81a3fb89%3A0x4838cdd0909f34d1!2sBurger%20King!5e0!3m2!1sen!2sin!4v1712046629544!5m2!1sen!2sin"
+                allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Burger King Location">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- FOOTER STRIP -->
+    <div class="footer-strip">
+        &copy; 2024 Burger King. All rights reserved.
+    </div>
+
+</body>
+</html>

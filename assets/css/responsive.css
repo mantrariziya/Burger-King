@@ -1,0 +1,232 @@
+/* ===== TABLET (max-width: 1024px) ===== */
+@media (max-width: 1024px) {
+
+    /* Fix parallax on touch/tablet */
+    .hero, .offers, .menu, .process, .drinks, .contact, footer {
+        background-attachment: scroll;
+    }
+
+    .navbar {
+        padding: 14px 30px;
+    }
+
+    .hero {
+        padding: 0 30px 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 44px;
+    }
+
+    .offers,
+    .menu,
+    .process,
+    .drinks,
+    .contact {
+        padding: 80px 30px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-content {
+        gap: 40px;
+    }
+
+    .process-text h2 {
+        font-size: 38px;
+    }
+}
+
+/* ===== MOBILE (max-width: 768px) ===== */
+@media (max-width: 768px) {
+
+    /* Cursor off on touch devices */
+    .cursor,
+    .cursor-dot {
+        display: none;
+    }
+
+    *, *::before, *::after {
+        cursor: auto;
+    }
+
+    /* Navbar */
+    .navbar {
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nav-logo span {
+        font-size: 20px;
+    }
+
+    .navbar nav ul {
+        gap: 4px;
+    }
+
+    .navbar nav ul li a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 100px 20px 60px;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .btn {
+        font-size: 13px;
+        padding: 12px 24px;
+    }
+
+    /* Offers */
+    .offers {
+        padding: 60px 20px;
+    }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .offer-card img {
+        height: 220px;
+    }
+
+    /* Menu */
+    .menu {
+        padding: 60px 20px;
+    }
+
+    .menu h2 {
+        font-size: 34px;
+        margin-bottom: 36px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .menu-card h3 {
+        font-size: 16px;
+    }
+
+    /* Process */
+    .process {
+        padding: 60px 20px;
+    }
+
+    .process-content {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+
+    .process-text h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .process-text p {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    /* Drinks */
+    .drinks {
+        padding: 60px 20px;
+    }
+
+    .drinks h2 {
+        font-size: 34px;
+        margin-bottom: 36px;
+    }
+
+    .drinks-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .drink-card img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .drink-card h3 {
+        font-size: 15px;
+    }
+
+    /* Contact */
+    .contact {
+        padding: 60px 20px;
+        min-height: auto;
+    }
+
+    .contact-form {
+        padding: 40px 24px;
+    }
+
+    .contact-form h2 {
+        font-size: 28px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 40px 20px;
+        gap: 20px;
+    }
+
+    .footer-logo span {
+        font-size: 22px;
+    }
+
+    .footer-rating h3 {
+        font-size: 18px;
+    }
+
+    .stars label {
+        font-size: 38px;
+    }
+}
+
+/* ===== SMALL MOBILE (max-width: 480px) ===== */
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .drinks-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar nav ul li a {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+}
